@@ -1,0 +1,1776 @@
+{
+  "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "periods_per_day": 9,
+  "teachers": [
+    {
+      "id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+      "name": "Carol",
+      "teaching_periods": 30,
+      "planning_periods": 8,
+      "availability": []
+    },
+    {
+      "id": "379ab090-1b06-5af1-895e-df26a1428968",
+      "name": "Nonato",
+      "teaching_periods": 20,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "0d6129b0-13e5-59bf-856c-660a366f2776",
+      "name": "Bet",
+      "teaching_periods": 8,
+      "planning_periods": 3,
+      "availability": []
+    },
+    {
+      "id": "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+      "name": "Elizabete",
+      "teaching_periods": 14,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+      "name": "Paulo",
+      "teaching_periods": 12,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "30149555-aef8-563b-98d1-37d983309730",
+      "name": "Valdelice",
+      "teaching_periods": 14,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+      "name": "André",
+      "teaching_periods": 10,
+      "planning_periods": 3,
+      "availability": []
+    },
+    {
+      "id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+      "name": "Igor",
+      "teaching_periods": 14,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+      "name": "Cris",
+      "teaching_periods": 20,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+      "name": "Euller",
+      "teaching_periods": 8,
+      "planning_periods": 3,
+      "availability": []
+    },
+    {
+      "id": "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+      "name": "Thiago",
+      "teaching_periods": 10,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "410b0276-0c84-54f1-847c-aeca0e6adae6",
+      "name": "Ozario",
+      "teaching_periods": 16,
+      "planning_periods": 5,
+      "availability": []
+    },
+    {
+      "id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+      "name": "Christian",
+      "teaching_periods": 22,
+      "planning_periods": 7,
+      "availability": []
+    },
+    {
+      "id": "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+      "name": "João Neto",
+      "teaching_periods": 12,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "8d1fb885-2737-5add-872f-4fef6783756f",
+      "name": "Amanda",
+      "teaching_periods": 6,
+      "planning_periods": 2,
+      "availability": []
+    },
+    {
+      "id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+      "name": "Leonira",
+      "teaching_periods": 20,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+      "name": "Lucas",
+      "teaching_periods": 20,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+      "name": "Fatinha",
+      "teaching_periods": 18,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+      "name": "Neto",
+      "teaching_periods": 16,
+      "planning_periods": 5,
+      "availability": []
+    },
+    {
+      "id": "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+      "name": "Daniel",
+      "teaching_periods": 12,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+      "name": "Erbesnia",
+      "teaching_periods": 20,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "53706f34-59c0-5d1c-add7-94ec49df5140",
+      "name": "T.Bessa",
+      "teaching_periods": 16,
+      "planning_periods": 5,
+      "availability": []
+    },
+    {
+      "id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+      "name": "Valdete",
+      "teaching_periods": 12,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+      "name": "Felipe",
+      "teaching_periods": 8,
+      "planning_periods": 3,
+      "availability": []
+    },
+    {
+      "id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+      "name": "Nanda",
+      "teaching_periods": 16,
+      "planning_periods": 5,
+      "availability": []
+    },
+    {
+      "id": "4d28212a-bae1-5f82-986d-9427aa738d9c",
+      "name": "Lopes",
+      "teaching_periods": 8,
+      "planning_periods": 3,
+      "availability": []
+    },
+    {
+      "id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+      "name": "Luiza",
+      "teaching_periods": 18,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+      "name": "Dutra",
+      "teaching_periods": 20,
+      "planning_periods": 6,
+      "availability": []
+    },
+    {
+      "id": "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+      "name": "Rebeca",
+      "teaching_periods": 12,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "43133487-a2f5-5566-a266-b208e12a37e0",
+      "name": "Nilza",
+      "teaching_periods": 10,
+      "planning_periods": 4,
+      "availability": []
+    },
+    {
+      "id": "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+      "name": "Marcelo",
+      "teaching_periods": 4,
+      "planning_periods": 2,
+      "availability": []
+    },
+    {
+      "id": "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73",
+      "name": "Gustavo",
+      "teaching_periods": 4,
+      "planning_periods": 2,
+      "availability": []
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+      "name": "Língua Portuguesa",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+      "name": "Matemática",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+      "name": "Química",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+      "name": "Física",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+      "name": "Biologia",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+      "name": "Filosofia",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+      "name": "Geografia",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+      "name": "História",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "2641a457-4890-5e43-8921-f68009283d01",
+      "name": "Sociologia",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+      "name": "Inglês",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+      "name": "Espanhol",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "72a22714-be18-5046-a6fe-20327dc82db8",
+      "name": "Arte",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+      "name": "Educação Física",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+      "name": "Redação",
+      "requires_environment": true,
+      "allows_consecutive": true
+    },
+    {
+      "id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+      "name": "Formação Cidadã",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+      "name": "NTPPS",
+      "requires_environment": true,
+      "allows_consecutive": true
+    },
+    {
+      "id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+      "name": "Estudo Orientado",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+      "name": "Educação Física I",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+      "name": "Cultura Digital",
+      "requires_environment": true,
+      "allows_consecutive": true
+    },
+    {
+      "id": "08b03540-0671-5cc5-bcd9-1a05c78693fd",
+      "name": "Eletiva Matemática",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "75df198a-bec2-5e2b-ac51-fe2194f793fa",
+      "name": "Eletiva Linguagens",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "0e813905-885e-5d34-bac3-36c169a4bea9",
+      "name": "Eletiva Natureza",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "fe2b47eb-e109-511a-b734-40013eacdb05",
+      "name": "Eletiva Humanas",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "9be84eb9-2f67-53c9-a53e-3811eee6d3b6",
+      "name": "Clube Estudantil",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "d0cd365d-2113-5a78-bf83-429d5f0e2b2b",
+      "name": "Aprofund. Língua Portuguesa",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "510c9cfd-2d67-57e6-bc58-6ac66678a40a",
+      "name": "Aprofund. Matemática",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "6e302a25-6713-50de-819f-e0f89842d809",
+      "name": "Língua Estrangeira Espanhol",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "6312a213-fb8c-5e19-9f48-deaf7053615c",
+      "name": "Matemática p/ Enem",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "8120ed03-06bb-5171-a715-156cdd8017db",
+      "name": "Linguagens p/ Enem",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "f903526d-f57c-5b22-9a6c-6987a9757ca4",
+      "name": "Natureza p/ Enem",
+      "requires_environment": false,
+      "allows_consecutive": true
+    },
+    {
+      "id": "2b316888-3e12-5088-816f-4b16ddc60f15",
+      "name": "Humanas p/ Enem",
+      "requires_environment": false,
+      "allows_consecutive": true
+    }
+  ],
+  "environments": [
+    {
+      "id": "339b3d85-bc2e-5474-8075-c345145fb395",
+      "name": "Laboratório de Informática",
+      "capacity": null,
+      "discipline_ids": [
+        "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+        "96360a02-e71c-5200-89c1-edddd8a90f26"
+      ],
+      "teacher_ids": [
+        "17629add-bdc8-54c9-96f3-7e2196a164da",
+        "379ab090-1b06-5af1-895e-df26a1428968",
+        "0d6129b0-13e5-59bf-856c-660a366f2776",
+        "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+        "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+        "30149555-aef8-563b-98d1-37d983309730",
+        "2fa620b6-934d-5489-9020-faf6c54c4442",
+        "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+        "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+        "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+        "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+        "410b0276-0c84-54f1-847c-aeca0e6adae6",
+        "7b469b87-47d5-5817-b1d2-741b8981054e",
+        "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+        "8d1fb885-2737-5add-872f-4fef6783756f",
+        "49717fa1-6262-52aa-b22e-29b658441d9e",
+        "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+        "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+        "0699c82e-5e66-5aad-afdd-65ed5221e982",
+        "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+        "b20e55a0-4cc5-529b-a730-bbaad8779315",
+        "53706f34-59c0-5d1c-add7-94ec49df5140",
+        "1df2f5e0-d1bc-5de6-a675-b43076293181",
+        "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+        "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+        "4d28212a-bae1-5f82-986d-9427aa738d9c",
+        "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+        "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+        "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+        "43133487-a2f5-5566-a266-b208e12a37e0",
+        "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+        "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73"
+      ],
+      "class_ids": [
+        "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+        "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+        "b8015e87-abe5-5d52-be27-f4a176f088c8",
+        "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+        "70fcb027-e31a-586a-9830-330bb530f4a3",
+        "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+        "30680f93-9d25-5248-bfec-403cf9fe4842",
+        "3f3d9a17-11f9-58dd-beb8-664d92714475"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "a7c78172-7f5c-5ef6-b696-fca407613de0",
+      "name": "Laboratório de Ciências",
+      "capacity": null,
+      "discipline_ids": [
+        "8fb49521-0af0-53b3-950a-9167b88a16f3",
+        "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+        "c37c47c2-8970-5627-ab1a-5c5a3c418811"
+      ],
+      "teacher_ids": [
+        "17629add-bdc8-54c9-96f3-7e2196a164da",
+        "379ab090-1b06-5af1-895e-df26a1428968",
+        "0d6129b0-13e5-59bf-856c-660a366f2776",
+        "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+        "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+        "30149555-aef8-563b-98d1-37d983309730",
+        "2fa620b6-934d-5489-9020-faf6c54c4442",
+        "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+        "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+        "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+        "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+        "410b0276-0c84-54f1-847c-aeca0e6adae6",
+        "7b469b87-47d5-5817-b1d2-741b8981054e",
+        "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+        "8d1fb885-2737-5add-872f-4fef6783756f",
+        "49717fa1-6262-52aa-b22e-29b658441d9e",
+        "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+        "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+        "0699c82e-5e66-5aad-afdd-65ed5221e982",
+        "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+        "b20e55a0-4cc5-529b-a730-bbaad8779315",
+        "53706f34-59c0-5d1c-add7-94ec49df5140",
+        "1df2f5e0-d1bc-5de6-a675-b43076293181",
+        "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+        "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+        "4d28212a-bae1-5f82-986d-9427aa738d9c",
+        "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+        "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+        "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+        "43133487-a2f5-5566-a266-b208e12a37e0",
+        "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+        "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73"
+      ],
+      "class_ids": [
+        "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+        "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+        "b8015e87-abe5-5d52-be27-f4a176f088c8",
+        "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+        "70fcb027-e31a-586a-9830-330bb530f4a3",
+        "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+        "30680f93-9d25-5248-bfec-403cf9fe4842",
+        "3f3d9a17-11f9-58dd-beb8-664d92714475"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "913577aa-82b4-530c-90e3-7b3540dcdb5e",
+      "name": "Laboratório de Redação",
+      "capacity": null,
+      "discipline_ids": [
+        "f3ef58f1-ae6d-5f81-88d8-e04d495e5275"
+      ],
+      "teacher_ids": [
+        "17629add-bdc8-54c9-96f3-7e2196a164da",
+        "379ab090-1b06-5af1-895e-df26a1428968",
+        "0d6129b0-13e5-59bf-856c-660a366f2776",
+        "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+        "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+        "30149555-aef8-563b-98d1-37d983309730",
+        "2fa620b6-934d-5489-9020-faf6c54c4442",
+        "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+        "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+        "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+        "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+        "410b0276-0c84-54f1-847c-aeca0e6adae6",
+        "7b469b87-47d5-5817-b1d2-741b8981054e",
+        "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+        "8d1fb885-2737-5add-872f-4fef6783756f",
+        "49717fa1-6262-52aa-b22e-29b658441d9e",
+        "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+        "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+        "0699c82e-5e66-5aad-afdd-65ed5221e982",
+        "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+        "b20e55a0-4cc5-529b-a730-bbaad8779315",
+        "53706f34-59c0-5d1c-add7-94ec49df5140",
+        "1df2f5e0-d1bc-5de6-a675-b43076293181",
+        "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+        "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+        "4d28212a-bae1-5f82-986d-9427aa738d9c",
+        "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+        "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+        "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+        "43133487-a2f5-5566-a266-b208e12a37e0",
+        "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+        "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73"
+      ],
+      "class_ids": [
+        "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+        "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+        "b8015e87-abe5-5d52-be27-f4a176f088c8",
+        "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+        "70fcb027-e31a-586a-9830-330bb530f4a3",
+        "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+        "30680f93-9d25-5248-bfec-403cf9fe4842",
+        "3f3d9a17-11f9-58dd-beb8-664d92714475"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "00f21a0b-b7c8-52af-861d-496b0444fe3a",
+      "name": "Laboratório de Humanas",
+      "capacity": null,
+      "discipline_ids": [
+        "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+        "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+        "d5da6619-9b8d-572b-9e36-35e0c7592137",
+        "2641a457-4890-5e43-8921-f68009283d01"
+      ],
+      "teacher_ids": [
+        "17629add-bdc8-54c9-96f3-7e2196a164da",
+        "379ab090-1b06-5af1-895e-df26a1428968",
+        "0d6129b0-13e5-59bf-856c-660a366f2776",
+        "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+        "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+        "30149555-aef8-563b-98d1-37d983309730",
+        "2fa620b6-934d-5489-9020-faf6c54c4442",
+        "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+        "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+        "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+        "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+        "410b0276-0c84-54f1-847c-aeca0e6adae6",
+        "7b469b87-47d5-5817-b1d2-741b8981054e",
+        "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+        "8d1fb885-2737-5add-872f-4fef6783756f",
+        "49717fa1-6262-52aa-b22e-29b658441d9e",
+        "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+        "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+        "0699c82e-5e66-5aad-afdd-65ed5221e982",
+        "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+        "b20e55a0-4cc5-529b-a730-bbaad8779315",
+        "53706f34-59c0-5d1c-add7-94ec49df5140",
+        "1df2f5e0-d1bc-5de6-a675-b43076293181",
+        "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+        "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+        "4d28212a-bae1-5f82-986d-9427aa738d9c",
+        "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+        "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+        "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+        "43133487-a2f5-5566-a266-b208e12a37e0",
+        "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+        "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73"
+      ],
+      "class_ids": [
+        "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+        "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+        "b8015e87-abe5-5d52-be27-f4a176f088c8",
+        "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+        "70fcb027-e31a-586a-9830-330bb530f4a3",
+        "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+        "30680f93-9d25-5248-bfec-403cf9fe4842",
+        "3f3d9a17-11f9-58dd-beb8-664d92714475"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "ed4872ed-4c12-5aa1-9068-b0cce120a421",
+      "name": "Biblioteca",
+      "capacity": null,
+      "discipline_ids": [
+        "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+        "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+        "d6c2885d-0864-543c-ba33-37af7cff64e4"
+      ],
+      "teacher_ids": [
+        "17629add-bdc8-54c9-96f3-7e2196a164da",
+        "379ab090-1b06-5af1-895e-df26a1428968",
+        "0d6129b0-13e5-59bf-856c-660a366f2776",
+        "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+        "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+        "30149555-aef8-563b-98d1-37d983309730",
+        "2fa620b6-934d-5489-9020-faf6c54c4442",
+        "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+        "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+        "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+        "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+        "410b0276-0c84-54f1-847c-aeca0e6adae6",
+        "7b469b87-47d5-5817-b1d2-741b8981054e",
+        "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+        "8d1fb885-2737-5add-872f-4fef6783756f",
+        "49717fa1-6262-52aa-b22e-29b658441d9e",
+        "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+        "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+        "0699c82e-5e66-5aad-afdd-65ed5221e982",
+        "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+        "b20e55a0-4cc5-529b-a730-bbaad8779315",
+        "53706f34-59c0-5d1c-add7-94ec49df5140",
+        "1df2f5e0-d1bc-5de6-a675-b43076293181",
+        "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+        "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+        "4d28212a-bae1-5f82-986d-9427aa738d9c",
+        "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+        "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+        "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+        "43133487-a2f5-5566-a266-b208e12a37e0",
+        "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+        "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73"
+      ],
+      "class_ids": [
+        "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+        "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+        "b8015e87-abe5-5d52-be27-f4a176f088c8",
+        "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+        "70fcb027-e31a-586a-9830-330bb530f4a3",
+        "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+        "30680f93-9d25-5248-bfec-403cf9fe4842",
+        "3f3d9a17-11f9-58dd-beb8-664d92714475"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "77861f9a-070c-55ce-9698-0e616188eafc",
+      "name": "Sala de Vídeo",
+      "capacity": null,
+      "discipline_ids": [
+        "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+        "f903526d-f57c-5b22-9a6c-6987a9757ca4",
+        "2b316888-3e12-5088-816f-4b16ddc60f15"
+      ],
+      "teacher_ids": [
+        "17629add-bdc8-54c9-96f3-7e2196a164da",
+        "379ab090-1b06-5af1-895e-df26a1428968",
+        "0d6129b0-13e5-59bf-856c-660a366f2776",
+        "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+        "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+        "30149555-aef8-563b-98d1-37d983309730",
+        "2fa620b6-934d-5489-9020-faf6c54c4442",
+        "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+        "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+        "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+        "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+        "410b0276-0c84-54f1-847c-aeca0e6adae6",
+        "7b469b87-47d5-5817-b1d2-741b8981054e",
+        "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+        "8d1fb885-2737-5add-872f-4fef6783756f",
+        "49717fa1-6262-52aa-b22e-29b658441d9e",
+        "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+        "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+        "0699c82e-5e66-5aad-afdd-65ed5221e982",
+        "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+        "b20e55a0-4cc5-529b-a730-bbaad8779315",
+        "53706f34-59c0-5d1c-add7-94ec49df5140",
+        "1df2f5e0-d1bc-5de6-a675-b43076293181",
+        "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+        "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+        "4d28212a-bae1-5f82-986d-9427aa738d9c",
+        "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+        "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+        "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+        "43133487-a2f5-5566-a266-b208e12a37e0",
+        "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+        "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73"
+      ],
+      "class_ids": [
+        "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+        "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+        "b8015e87-abe5-5d52-be27-f4a176f088c8",
+        "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+        "70fcb027-e31a-586a-9830-330bb530f4a3",
+        "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+        "30680f93-9d25-5248-bfec-403cf9fe4842",
+        "3f3d9a17-11f9-58dd-beb8-664d92714475"
+      ],
+      "blocked": []
+    }
+  ],
+  "classes": [
+    {
+      "id": "ed241a1e-960e-5a36-b57e-223eee7a02d7",
+      "name": "1ª ANO A",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "fe6d7dac-01bb-5052-98fa-d36aa911aa35",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "53706f34-59c0-5d1c-add7-94ec49df5140",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+          "teacher_id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+          "teacher_id": "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "53706f34-59c0-5d1c-add7-94ec49df5140",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+          "teacher_id": "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "08b03540-0671-5cc5-bcd9-1a05c78693fd",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "75df198a-bec2-5e2b-ac51-fe2194f793fa",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0e813905-885e-5d34-bac3-36c169a4bea9",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "fe2b47eb-e109-511a-b734-40013eacdb05",
+          "teacher_id": "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "9be84eb9-2f67-53c9-a53e-3811eee6d3b6",
+          "teacher_id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "8b9cf11d-c1a5-5b85-8ae6-660799dbcb78",
+      "name": "1ª ANO B",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "c03f9ea0-089d-5be5-83ab-8fdf699072a9",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "8d1fb885-2737-5add-872f-4fef6783756f",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "53706f34-59c0-5d1c-add7-94ec49df5140",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+          "teacher_id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+          "teacher_id": "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "53706f34-59c0-5d1c-add7-94ec49df5140",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+          "teacher_id": "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "08b03540-0671-5cc5-bcd9-1a05c78693fd",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "75df198a-bec2-5e2b-ac51-fe2194f793fa",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0e813905-885e-5d34-bac3-36c169a4bea9",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "fe2b47eb-e109-511a-b734-40013eacdb05",
+          "teacher_id": "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "9be84eb9-2f67-53c9-a53e-3811eee6d3b6",
+          "teacher_id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "b8015e87-abe5-5d52-be27-f4a176f088c8",
+      "name": "1ª ANO C",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "410b0276-0c84-54f1-847c-aeca0e6adae6",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "379ab090-1b06-5af1-895e-df26a1428968",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+          "teacher_id": "f21b6b66-b0fc-5fae-9b17-99f92414f0f0",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+          "teacher_id": "598f8b3d-6ef6-548a-b580-9bb6afe4272e",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "53706f34-59c0-5d1c-add7-94ec49df5140",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+          "teacher_id": "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "08b03540-0671-5cc5-bcd9-1a05c78693fd",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "75df198a-bec2-5e2b-ac51-fe2194f793fa",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0e813905-885e-5d34-bac3-36c169a4bea9",
+          "teacher_id": "8d1fb885-2737-5add-872f-4fef6783756f",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "fe2b47eb-e109-511a-b734-40013eacdb05",
+          "teacher_id": "4d28212a-bae1-5f82-986d-9427aa738d9c",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "9be84eb9-2f67-53c9-a53e-3811eee6d3b6",
+          "teacher_id": "e58ca726-856b-5e08-9b6b-57e6fc69362e",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "5186679a-035d-5e4e-89f3-f8090ebba6a2",
+      "name": "2ª ANO A",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "379ab090-1b06-5af1-895e-df26a1428968",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "410b0276-0c84-54f1-847c-aeca0e6adae6",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "379ab090-1b06-5af1-895e-df26a1428968",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+          "teacher_id": "f6bdc13f-a5a3-5d6b-85d3-2ec9381d3832",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "08b03540-0671-5cc5-bcd9-1a05c78693fd",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "75df198a-bec2-5e2b-ac51-fe2194f793fa",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0e813905-885e-5d34-bac3-36c169a4bea9",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "fe2b47eb-e109-511a-b734-40013eacdb05",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "70fcb027-e31a-586a-9830-330bb530f4a3",
+      "name": "2ª ANO B",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "379ab090-1b06-5af1-895e-df26a1428968",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 3
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+          "teacher_id": "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+          "teacher_id": "43133487-a2f5-5566-a266-b208e12a37e0",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+          "teacher_id": "43133487-a2f5-5566-a266-b208e12a37e0",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "6a378e86-d0ab-5216-8dae-e8b9d1a8dbdc",
+      "name": "2ª ANO C",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "0d6129b0-13e5-59bf-856c-660a366f2776",
+          "weekly_periods": 3
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 3
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "74ddcc27-6383-5d78-a5a4-52bc149b7291",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "5b2db7f6-1e82-5118-97aa-479d9af88d32",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "96360a02-e71c-5200-89c1-edddd8a90f26",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "1283387f-0baa-5145-a07c-7b484ccb9349",
+          "teacher_id": "43133487-a2f5-5566-a266-b208e12a37e0",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0f2e9e96-4feb-522d-b9fc-df883dcbd2ed",
+          "teacher_id": "adb127e2-83c1-5c2f-a1d1-db653c0aa0d9",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "08b03540-0671-5cc5-bcd9-1a05c78693fd",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "fe2b47eb-e109-511a-b734-40013eacdb05",
+          "teacher_id": "eb884000-2d83-5d52-b4a8-7d9e3ed8dc73",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "30680f93-9d25-5248-bfec-403cf9fe4842",
+      "name": "3ª ANO A",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "379ab090-1b06-5af1-895e-df26a1428968",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "4d28212a-bae1-5f82-986d-9427aa738d9c",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "aefa5c54-1bfc-58b2-9d6b-5c78329d0536",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "d0cd365d-2113-5a78-bf83-429d5f0e2b2b",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "510c9cfd-2d67-57e6-bc58-6ac66678a40a",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "6e302a25-6713-50de-819f-e0f89842d809",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "6312a213-fb8c-5e19-9f48-deaf7053615c",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "8120ed03-06bb-5171-a715-156cdd8017db",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "f903526d-f57c-5b22-9a6c-6987a9757ca4",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2b316888-3e12-5088-816f-4b16ddc60f15",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 2
+        }
+      ]
+    },
+    {
+      "id": "3f3d9a17-11f9-58dd-beb8-664d92714475",
+      "name": "3ª ANO B",
+      "student_count": 35,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "periods_per_day": 9,
+      "disciplines": [
+        {
+          "discipline_id": "42e4b1e1-9760-51f1-95df-ae2cfbae64e3",
+          "teacher_id": "0d6129b0-13e5-59bf-856c-660a366f2776",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "85bf234d-fe2f-5433-8f85-0e2627147216",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "8fb49521-0af0-53b3-950a-9167b88a16f3",
+          "teacher_id": "49717fa1-6262-52aa-b22e-29b658441d9e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "24f5d53a-5c59-5c0d-beb9-eab120ba3fd4",
+          "teacher_id": "6b1ecf77-1a0d-5da9-8120-9e73a7b5905a",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "c37c47c2-8970-5627-ab1a-5c5a3c418811",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "554e027f-0d54-5be9-9dc7-a0147ef62fee",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2f97fccb-be5b-5144-a5d3-f56f04dbeab2",
+          "teacher_id": "1df2f5e0-d1bc-5de6-a675-b43076293181",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d5da6619-9b8d-572b-9e36-35e0c7592137",
+          "teacher_id": "4d28212a-bae1-5f82-986d-9427aa738d9c",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "2641a457-4890-5e43-8921-f68009283d01",
+          "teacher_id": "b20e55a0-4cc5-529b-a730-bbaad8779315",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "939190a8-b19a-5d0c-b238-11fee4d7c3f8",
+          "teacher_id": "4dec38f4-4aa0-5bbc-8b12-a089b7f4d420",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "d6c2885d-0864-543c-ba33-37af7cff64e4",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "72a22714-be18-5046-a6fe-20327dc82db8",
+          "teacher_id": "2fa620b6-934d-5489-9020-faf6c54c4442",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "c6d3bac2-2ba5-5042-b5fe-ce8359149ff3",
+          "teacher_id": "35fc4de8-4654-56c9-b4d2-b7858a4a39cf",
+          "weekly_periods": 1
+        },
+        {
+          "discipline_id": "f3ef58f1-ae6d-5f81-88d8-e04d495e5275",
+          "teacher_id": "17629add-bdc8-54c9-96f3-7e2196a164da",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "0ff59b42-e90b-5b47-9ea1-2e689ea546b7",
+          "teacher_id": "792fa93f-41bd-54fb-9440-b0c5e1f68103",
+          "weekly_periods": 4
+        },
+        {
+          "discipline_id": "d0cd365d-2113-5a78-bf83-429d5f0e2b2b",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "510c9cfd-2d67-57e6-bc58-6ac66678a40a",
+          "teacher_id": "a0997ec3-18f1-5e27-8ffd-2a2999d8fb27",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "6e302a25-6713-50de-819f-e0f89842d809",
+          "teacher_id": "30149555-aef8-563b-98d1-37d983309730",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "6312a213-fb8c-5e19-9f48-deaf7053615c",
+          "teacher_id": "7b469b87-47d5-5817-b1d2-741b8981054e",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "8120ed03-06bb-5171-a715-156cdd8017db",
+          "teacher_id": "3e99e238-8184-5d73-a921-b8b1502ee4ee",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "f903526d-f57c-5b22-9a6c-6987a9757ca4",
+          "teacher_id": "0699c82e-5e66-5aad-afdd-65ed5221e982",
+          "weekly_periods": 2
+        },
+        {
+          "discipline_id": "2b316888-3e12-5088-816f-4b16ddc60f15",
+          "teacher_id": "4e6f1e3a-383c-5fe6-97e5-0ec0a8a96df7",
+          "weekly_periods": 2
+        }
+      ]
+    }
+  ],
+  "planning_categories": [],
+  "fixed": [],
+  "time_limit_seconds": 60,
+  "random_seed": 42,
+  "weights": {}
+}
